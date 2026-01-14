@@ -1,0 +1,9 @@
+/Users/harjaapdhillon/Desktop/perpdex/onchain/target/debug/deps/solana_loader_v3_interface-a9b6d59d4f9fe3b6.d: /Users/harjaapdhillon/.cargo/registry/src/index.crates.io-1949cf8c6b5b557f/solana-loader-v3-interface-5.0.0/src/lib.rs /Users/harjaapdhillon/.cargo/registry/src/index.crates.io-1949cf8c6b5b557f/solana-loader-v3-interface-5.0.0/src/instruction.rs /Users/harjaapdhillon/.cargo/registry/src/index.crates.io-1949cf8c6b5b557f/solana-loader-v3-interface-5.0.0/src/state.rs
+
+/Users/harjaapdhillon/Desktop/perpdex/onchain/target/debug/deps/libsolana_loader_v3_interface-a9b6d59d4f9fe3b6.rlib: /Users/harjaapdhillon/.cargo/registry/src/index.crates.io-1949cf8c6b5b557f/solana-loader-v3-interface-5.0.0/src/lib.rs /Users/harjaapdhillon/.cargo/registry/src/index.crates.io-1949cf8c6b5b557f/solana-loader-v3-interface-5.0.0/src/instruction.rs /Users/harjaapdhillon/.cargo/registry/src/index.crates.io-1949cf8c6b5b557f/solana-loader-v3-interface-5.0.0/src/state.rs
+
+/Users/harjaapdhillon/Desktop/perpdex/onchain/target/debug/deps/libsolana_loader_v3_interface-a9b6d59d4f9fe3b6.rmeta: /Users/harjaapdhillon/.cargo/registry/src/index.crates.io-1949cf8c6b5b557f/solana-loader-v3-interface-5.0.0/src/lib.rs /Users/harjaapdhillon/.cargo/registry/src/index.crates.io-1949cf8c6b5b557f/solana-loader-v3-interface-5.0.0/src/instruction.rs /Users/harjaapdhillon/.cargo/registry/src/index.crates.io-1949cf8c6b5b557f/solana-loader-v3-interface-5.0.0/src/state.rs
+
+/Users/harjaapdhillon/.cargo/registry/src/index.crates.io-1949cf8c6b5b557f/solana-loader-v3-interface-5.0.0/src/lib.rs:
+/Users/harjaapdhillon/.cargo/registry/src/index.crates.io-1949cf8c6b5b557f/solana-loader-v3-interface-5.0.0/src/instruction.rs:
+/Users/harjaapdhillon/.cargo/registry/src/index.crates.io-1949cf8c6b5b557f/solana-loader-v3-interface-5.0.0/src/state.rs:

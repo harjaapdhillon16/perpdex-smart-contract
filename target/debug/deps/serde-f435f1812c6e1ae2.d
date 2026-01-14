@@ -1,0 +1,14 @@
+/Users/harjaapdhillon/Desktop/perpdex/onchain/target/debug/deps/serde-f435f1812c6e1ae2.d: /Users/harjaapdhillon/.cargo/registry/src/index.crates.io-1949cf8c6b5b557f/serde-1.0.228/src/lib.rs /Users/harjaapdhillon/.cargo/registry/src/index.crates.io-1949cf8c6b5b557f/serde-1.0.228/src/integer128.rs /Users/harjaapdhillon/.cargo/registry/src/index.crates.io-1949cf8c6b5b557f/serde-1.0.228/src/private/mod.rs /Users/harjaapdhillon/.cargo/registry/src/index.crates.io-1949cf8c6b5b557f/serde-1.0.228/src/private/de.rs /Users/harjaapdhillon/.cargo/registry/src/index.crates.io-1949cf8c6b5b557f/serde-1.0.228/src/private/ser.rs /Users/harjaapdhillon/Desktop/perpdex/onchain/target/debug/build/serde-98b69ef7c6affb84/out/private.rs
+
+/Users/harjaapdhillon/Desktop/perpdex/onchain/target/debug/deps/libserde-f435f1812c6e1ae2.rlib: /Users/harjaapdhillon/.cargo/registry/src/index.crates.io-1949cf8c6b5b557f/serde-1.0.228/src/lib.rs /Users/harjaapdhillon/.cargo/registry/src/index.crates.io-1949cf8c6b5b557f/serde-1.0.228/src/integer128.rs /Users/harjaapdhillon/.cargo/registry/src/index.crates.io-1949cf8c6b5b557f/serde-1.0.228/src/private/mod.rs /Users/harjaapdhillon/.cargo/registry/src/index.crates.io-1949cf8c6b5b557f/serde-1.0.228/src/private/de.rs /Users/harjaapdhillon/.cargo/registry/src/index.crates.io-1949cf8c6b5b557f/serde-1.0.228/src/private/ser.rs /Users/harjaapdhillon/Desktop/perpdex/onchain/target/debug/build/serde-98b69ef7c6affb84/out/private.rs
+
+/Users/harjaapdhillon/Desktop/perpdex/onchain/target/debug/deps/libserde-f435f1812c6e1ae2.rmeta: /Users/harjaapdhillon/.cargo/registry/src/index.crates.io-1949cf8c6b5b557f/serde-1.0.228/src/lib.rs /Users/harjaapdhillon/.cargo/registry/src/index.crates.io-1949cf8c6b5b557f/serde-1.0.228/src/integer128.rs /Users/harjaapdhillon/.cargo/registry/src/index.crates.io-1949cf8c6b5b557f/serde-1.0.228/src/private/mod.rs /Users/harjaapdhillon/.cargo/registry/src/index.crates.io-1949cf8c6b5b557f/serde-1.0.228/src/private/de.rs /Users/harjaapdhillon/.cargo/registry/src/index.crates.io-1949cf8c6b5b557f/serde-1.0.228/src/private/ser.rs /Users/harjaapdhillon/Desktop/perpdex/onchain/target/debug/build/serde-98b69ef7c6affb84/out/private.rs
+
+/Users/harjaapdhillon/.cargo/registry/src/index.crates.io-1949cf8c6b5b557f/serde-1.0.228/src/lib.rs:
+/Users/harjaapdhillon/.cargo/registry/src/index.crates.io-1949cf8c6b5b557f/serde-1.0.228/src/integer128.rs:
+/Users/harjaapdhillon/.cargo/registry/src/index.crates.io-1949cf8c6b5b557f/serde-1.0.228/src/private/mod.rs:
+/Users/harjaapdhillon/.cargo/registry/src/index.crates.io-1949cf8c6b5b557f/serde-1.0.228/src/private/de.rs:
+/Users/harjaapdhillon/.cargo/registry/src/index.crates.io-1949cf8c6b5b557f/serde-1.0.228/src/private/ser.rs:
+/Users/harjaapdhillon/Desktop/perpdex/onchain/target/debug/build/serde-98b69ef7c6affb84/out/private.rs:
+
+# env-dep:OUT_DIR=/Users/harjaapdhillon/Desktop/perpdex/onchain/target/debug/build/serde-98b69ef7c6affb84/out

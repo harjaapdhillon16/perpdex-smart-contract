@@ -1,0 +1,10 @@
+/Users/harjaapdhillon/Desktop/perpdex/onchain/target/sbpf-solana-solana/release/deps/libgetrandom-9530b315854ff5e8.rmeta: /Users/harjaapdhillon/.cargo/registry/src/index.crates.io-6f17d22bba15001f/getrandom-0.1.16/src/lib.rs /Users/harjaapdhillon/.cargo/registry/src/index.crates.io-6f17d22bba15001f/getrandom-0.1.16/src/error.rs /Users/harjaapdhillon/.cargo/registry/src/index.crates.io-6f17d22bba15001f/getrandom-0.1.16/src/util.rs /Users/harjaapdhillon/.cargo/registry/src/index.crates.io-6f17d22bba15001f/getrandom-0.1.16/src/dummy.rs
+
+/Users/harjaapdhillon/Desktop/perpdex/onchain/target/sbpf-solana-solana/release/deps/libgetrandom-9530b315854ff5e8.rlib: /Users/harjaapdhillon/.cargo/registry/src/index.crates.io-6f17d22bba15001f/getrandom-0.1.16/src/lib.rs /Users/harjaapdhillon/.cargo/registry/src/index.crates.io-6f17d22bba15001f/getrandom-0.1.16/src/error.rs /Users/harjaapdhillon/.cargo/registry/src/index.crates.io-6f17d22bba15001f/getrandom-0.1.16/src/util.rs /Users/harjaapdhillon/.cargo/registry/src/index.crates.io-6f17d22bba15001f/getrandom-0.1.16/src/dummy.rs
+
+/Users/harjaapdhillon/Desktop/perpdex/onchain/target/sbpf-solana-solana/release/deps/getrandom-9530b315854ff5e8.d: /Users/harjaapdhillon/.cargo/registry/src/index.crates.io-6f17d22bba15001f/getrandom-0.1.16/src/lib.rs /Users/harjaapdhillon/.cargo/registry/src/index.crates.io-6f17d22bba15001f/getrandom-0.1.16/src/error.rs /Users/harjaapdhillon/.cargo/registry/src/index.crates.io-6f17d22bba15001f/getrandom-0.1.16/src/util.rs /Users/harjaapdhillon/.cargo/registry/src/index.crates.io-6f17d22bba15001f/getrandom-0.1.16/src/dummy.rs
+
+/Users/harjaapdhillon/.cargo/registry/src/index.crates.io-6f17d22bba15001f/getrandom-0.1.16/src/lib.rs:
+/Users/harjaapdhillon/.cargo/registry/src/index.crates.io-6f17d22bba15001f/getrandom-0.1.16/src/error.rs:
+/Users/harjaapdhillon/.cargo/registry/src/index.crates.io-6f17d22bba15001f/getrandom-0.1.16/src/util.rs:
+/Users/harjaapdhillon/.cargo/registry/src/index.crates.io-6f17d22bba15001f/getrandom-0.1.16/src/dummy.rs:

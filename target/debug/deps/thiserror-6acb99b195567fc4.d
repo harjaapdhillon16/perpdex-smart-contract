@@ -1,0 +1,14 @@
+/Users/harjaapdhillon/Desktop/perpdex/onchain/target/debug/deps/thiserror-6acb99b195567fc4.d: /Users/harjaapdhillon/.cargo/registry/src/index.crates.io-1949cf8c6b5b557f/thiserror-2.0.17/src/lib.rs /Users/harjaapdhillon/.cargo/registry/src/index.crates.io-1949cf8c6b5b557f/thiserror-2.0.17/src/aserror.rs /Users/harjaapdhillon/.cargo/registry/src/index.crates.io-1949cf8c6b5b557f/thiserror-2.0.17/src/display.rs /Users/harjaapdhillon/.cargo/registry/src/index.crates.io-1949cf8c6b5b557f/thiserror-2.0.17/src/var.rs /Users/harjaapdhillon/.cargo/registry/src/index.crates.io-1949cf8c6b5b557f/thiserror-2.0.17/src/private.rs /Users/harjaapdhillon/Desktop/perpdex/onchain/target/debug/build/thiserror-c587307bebe67cef/out/private.rs
+
+/Users/harjaapdhillon/Desktop/perpdex/onchain/target/debug/deps/libthiserror-6acb99b195567fc4.rlib: /Users/harjaapdhillon/.cargo/registry/src/index.crates.io-1949cf8c6b5b557f/thiserror-2.0.17/src/lib.rs /Users/harjaapdhillon/.cargo/registry/src/index.crates.io-1949cf8c6b5b557f/thiserror-2.0.17/src/aserror.rs /Users/harjaapdhillon/.cargo/registry/src/index.crates.io-1949cf8c6b5b557f/thiserror-2.0.17/src/display.rs /Users/harjaapdhillon/.cargo/registry/src/index.crates.io-1949cf8c6b5b557f/thiserror-2.0.17/src/var.rs /Users/harjaapdhillon/.cargo/registry/src/index.crates.io-1949cf8c6b5b557f/thiserror-2.0.17/src/private.rs /Users/harjaapdhillon/Desktop/perpdex/onchain/target/debug/build/thiserror-c587307bebe67cef/out/private.rs
+
+/Users/harjaapdhillon/Desktop/perpdex/onchain/target/debug/deps/libthiserror-6acb99b195567fc4.rmeta: /Users/harjaapdhillon/.cargo/registry/src/index.crates.io-1949cf8c6b5b557f/thiserror-2.0.17/src/lib.rs /Users/harjaapdhillon/.cargo/registry/src/index.crates.io-1949cf8c6b5b557f/thiserror-2.0.17/src/aserror.rs /Users/harjaapdhillon/.cargo/registry/src/index.crates.io-1949cf8c6b5b557f/thiserror-2.0.17/src/display.rs /Users/harjaapdhillon/.cargo/registry/src/index.crates.io-1949cf8c6b5b557f/thiserror-2.0.17/src/var.rs /Users/harjaapdhillon/.cargo/registry/src/index.crates.io-1949cf8c6b5b557f/thiserror-2.0.17/src/private.rs /Users/harjaapdhillon/Desktop/perpdex/onchain/target/debug/build/thiserror-c587307bebe67cef/out/private.rs
+
+/Users/harjaapdhillon/.cargo/registry/src/index.crates.io-1949cf8c6b5b557f/thiserror-2.0.17/src/lib.rs:
+/Users/harjaapdhillon/.cargo/registry/src/index.crates.io-1949cf8c6b5b557f/thiserror-2.0.17/src/aserror.rs:
+/Users/harjaapdhillon/.cargo/registry/src/index.crates.io-1949cf8c6b5b557f/thiserror-2.0.17/src/display.rs:
+/Users/harjaapdhillon/.cargo/registry/src/index.crates.io-1949cf8c6b5b557f/thiserror-2.0.17/src/var.rs:
+/Users/harjaapdhillon/.cargo/registry/src/index.crates.io-1949cf8c6b5b557f/thiserror-2.0.17/src/private.rs:
+/Users/harjaapdhillon/Desktop/perpdex/onchain/target/debug/build/thiserror-c587307bebe67cef/out/private.rs:
+
+# env-dep:OUT_DIR=/Users/harjaapdhillon/Desktop/perpdex/onchain/target/debug/build/thiserror-c587307bebe67cef/out

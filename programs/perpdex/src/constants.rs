@@ -1,0 +1,15 @@
+pub const PRICE_DECIMALS: u32 = 6;
+pub const PRICE_SCALE: i128 = 1_000_000;
+
+pub const COLLATERAL_DECIMALS: u32 = 6;
+
+pub const BPS_DENOMINATOR: u64 = 10_000;
+
+pub const MAX_STALENESS_SECONDS: i64 = 60;
+pub const MAX_CONFIDENCE_RATIO_BPS: u64 = 100;
+
+pub const MAX_ABS_PRICE: i128 = 1_000_000_000_000;
+
+pub const FUNDING_RATE_SCALE: i128 = 1_000_000;
+
+pub const LIQUIDATION_PENALTY_BPS: u64 = 50;

@@ -1,0 +1,8 @@
+/Users/harjaapdhillon/Desktop/perpdex/onchain/target/sbpf-solana-solana/release/deps/libsolana_clock-544bb57198ba8de6.rmeta: /Users/harjaapdhillon/.cargo/registry/src/index.crates.io-6f17d22bba15001f/solana-clock-2.2.2/src/lib.rs /Users/harjaapdhillon/.cargo/registry/src/index.crates.io-6f17d22bba15001f/solana-clock-2.2.2/src/sysvar.rs
+
+/Users/harjaapdhillon/Desktop/perpdex/onchain/target/sbpf-solana-solana/release/deps/libsolana_clock-544bb57198ba8de6.rlib: /Users/harjaapdhillon/.cargo/registry/src/index.crates.io-6f17d22bba15001f/solana-clock-2.2.2/src/lib.rs /Users/harjaapdhillon/.cargo/registry/src/index.crates.io-6f17d22bba15001f/solana-clock-2.2.2/src/sysvar.rs
+
+/Users/harjaapdhillon/Desktop/perpdex/onchain/target/sbpf-solana-solana/release/deps/solana_clock-544bb57198ba8de6.d: /Users/harjaapdhillon/.cargo/registry/src/index.crates.io-6f17d22bba15001f/solana-clock-2.2.2/src/lib.rs /Users/harjaapdhillon/.cargo/registry/src/index.crates.io-6f17d22bba15001f/solana-clock-2.2.2/src/sysvar.rs
+
+/Users/harjaapdhillon/.cargo/registry/src/index.crates.io-6f17d22bba15001f/solana-clock-2.2.2/src/lib.rs:
+/Users/harjaapdhillon/.cargo/registry/src/index.crates.io-6f17d22bba15001f/solana-clock-2.2.2/src/sysvar.rs:

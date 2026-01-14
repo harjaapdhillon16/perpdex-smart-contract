@@ -1,0 +1,26 @@
+[features]
+seeds = false
+skip-lint = false
+
+[programs.devnet]
+perpdex = "HGqW2bHqovHnVqMDsz59TdcXGZi5eEbVWVDuvScDUrEQ"
+
+# Optional – add later when you deploy
+[programs.testnet]
+perpdex = ""
+
+# Optional – only if you use solana-test-validator
+[programs.localnet]
+perpdex = ""
+
+[provider]
+cluster = "devnet"
+wallet = "~/.config/solana/id.json"
+
+[scripts]
+initialize-market = "ts-node scripts/initialize_market.ts"
+test = "anchor test"
+
+[toolchain]
+anchor_version = "0.32.1"
+

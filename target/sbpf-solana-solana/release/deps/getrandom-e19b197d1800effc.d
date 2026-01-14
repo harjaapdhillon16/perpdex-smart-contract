@@ -1,0 +1,10 @@
+/Users/harjaapdhillon/Desktop/perpdex/onchain/target/sbpf-solana-solana/release/deps/libgetrandom-e19b197d1800effc.rmeta: /Users/harjaapdhillon/.cargo/registry/src/index.crates.io-6f17d22bba15001f/getrandom-0.2.17/src/lib.rs /Users/harjaapdhillon/.cargo/registry/src/index.crates.io-6f17d22bba15001f/getrandom-0.2.17/src/error.rs /Users/harjaapdhillon/.cargo/registry/src/index.crates.io-6f17d22bba15001f/getrandom-0.2.17/src/util.rs /Users/harjaapdhillon/.cargo/registry/src/index.crates.io-6f17d22bba15001f/getrandom-0.2.17/src/custom.rs
+
+/Users/harjaapdhillon/Desktop/perpdex/onchain/target/sbpf-solana-solana/release/deps/libgetrandom-e19b197d1800effc.rlib: /Users/harjaapdhillon/.cargo/registry/src/index.crates.io-6f17d22bba15001f/getrandom-0.2.17/src/lib.rs /Users/harjaapdhillon/.cargo/registry/src/index.crates.io-6f17d22bba15001f/getrandom-0.2.17/src/error.rs /Users/harjaapdhillon/.cargo/registry/src/index.crates.io-6f17d22bba15001f/getrandom-0.2.17/src/util.rs /Users/harjaapdhillon/.cargo/registry/src/index.crates.io-6f17d22bba15001f/getrandom-0.2.17/src/custom.rs
+
+/Users/harjaapdhillon/Desktop/perpdex/onchain/target/sbpf-solana-solana/release/deps/getrandom-e19b197d1800effc.d: /Users/harjaapdhillon/.cargo/registry/src/index.crates.io-6f17d22bba15001f/getrandom-0.2.17/src/lib.rs /Users/harjaapdhillon/.cargo/registry/src/index.crates.io-6f17d22bba15001f/getrandom-0.2.17/src/error.rs /Users/harjaapdhillon/.cargo/registry/src/index.crates.io-6f17d22bba15001f/getrandom-0.2.17/src/util.rs /Users/harjaapdhillon/.cargo/registry/src/index.crates.io-6f17d22bba15001f/getrandom-0.2.17/src/custom.rs
+
+/Users/harjaapdhillon/.cargo/registry/src/index.crates.io-6f17d22bba15001f/getrandom-0.2.17/src/lib.rs:
+/Users/harjaapdhillon/.cargo/registry/src/index.crates.io-6f17d22bba15001f/getrandom-0.2.17/src/error.rs:
+/Users/harjaapdhillon/.cargo/registry/src/index.crates.io-6f17d22bba15001f/getrandom-0.2.17/src/util.rs:
+/Users/harjaapdhillon/.cargo/registry/src/index.crates.io-6f17d22bba15001f/getrandom-0.2.17/src/custom.rs:
